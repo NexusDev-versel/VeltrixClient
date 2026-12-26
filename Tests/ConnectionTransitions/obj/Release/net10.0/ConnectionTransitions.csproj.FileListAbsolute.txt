@@ -1,0 +1,15 @@
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\bin\Release\net10.0\ConnectionTransitions.exe
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\bin\Release\net10.0\ConnectionTransitions.deps.json
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\bin\Release\net10.0\ConnectionTransitions.runtimeconfig.json
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\bin\Release\net10.0\ConnectionTransitions.dll
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\bin\Release\net10.0\ConnectionTransitions.pdb
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.GeneratedMSBuildEditorConfig.editorconfig
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.AssemblyInfoInputs.cache
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.AssemblyInfo.cs
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.csproj.CoreCompileInputs.cache
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.dll
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\refint\ConnectionTransitions.dll
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.pdb
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ConnectionTransitions.genruntimeconfig.cache
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\ref\ConnectionTransitions.dll
+E:\Личные проекты\VeltrixClient\Tests\ConnectionTransitions\obj\Release\net10.0\Connecti.86EC14C5.Up2Date

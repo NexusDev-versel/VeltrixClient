@@ -1,0 +1,59 @@
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\MainWindow.baml
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\MainWindow.g.cs
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\App.g.cs
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient_MarkupCompile.cache
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.g.resources
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.GeneratedMSBuildEditorConfig.editorconfig
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.AssemblyInfoInputs.cache
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.AssemblyInfo.cs
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.csproj.CoreCompileInputs.cache
+E:\Личные проекты\VeltrixClient\bin\Debug\net10.0-windows\VeltrixClient.exe
+E:\Личные проекты\VeltrixClient\bin\Debug\net10.0-windows\VeltrixClient.deps.json
+E:\Личные проекты\VeltrixClient\bin\Debug\net10.0-windows\VeltrixClient.runtimeconfig.json
+E:\Личные проекты\VeltrixClient\bin\Debug\net10.0-windows\VeltrixClient.runtimeconfig.dev.json
+E:\Личные проекты\VeltrixClient\bin\Debug\net10.0-windows\VeltrixClient.dll
+E:\Личные проекты\VeltrixClient\bin\Debug\net10.0-windows\VeltrixClient.pdb
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.dll
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\refint\VeltrixClient.dll
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.pdb
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient.genruntimeconfig.cache
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\ref\VeltrixClient.dll
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixC.BFB81055.Up2Date
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixSmoke-9785166f-9de0-4e2c-9ae6-6dffe35439e1\VeltrixClient.exe
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixSmoke-9785166f-9de0-4e2c-9ae6-6dffe35439e1\VeltrixClient.deps.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixSmoke-9785166f-9de0-4e2c-9ae6-6dffe35439e1\VeltrixClient.runtimeconfig.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixSmoke-9785166f-9de0-4e2c-9ae6-6dffe35439e1\VeltrixClient.runtimeconfig.dev.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixSmoke-9785166f-9de0-4e2c-9ae6-6dffe35439e1\VeltrixClient.dll
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixSmoke-9785166f-9de0-4e2c-9ae6-6dffe35439e1\VeltrixClient.pdb
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixUI-2d1c5e81-ee21-4189-8da4-91b022bc62d1\VeltrixClient.exe
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixUI-2d1c5e81-ee21-4189-8da4-91b022bc62d1\VeltrixClient.deps.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixUI-2d1c5e81-ee21-4189-8da4-91b022bc62d1\VeltrixClient.runtimeconfig.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixUI-2d1c5e81-ee21-4189-8da4-91b022bc62d1\VeltrixClient.runtimeconfig.dev.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixUI-2d1c5e81-ee21-4189-8da4-91b022bc62d1\VeltrixClient.dll
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixUI-2d1c5e81-ee21-4189-8da4-91b022bc62d1\VeltrixClient.pdb
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixMotion-4b0e0a31-e034-4f39-8dab-a6674090542a\VeltrixClient.exe
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixMotion-4b0e0a31-e034-4f39-8dab-a6674090542a\VeltrixClient.deps.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixMotion-4b0e0a31-e034-4f39-8dab-a6674090542a\VeltrixClient.runtimeconfig.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixMotion-4b0e0a31-e034-4f39-8dab-a6674090542a\VeltrixClient.runtimeconfig.dev.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixMotion-4b0e0a31-e034-4f39-8dab-a6674090542a\VeltrixClient.dll
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixMotion-4b0e0a31-e034-4f39-8dab-a6674090542a\VeltrixClient.pdb
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixTheme-b1f3f442-7fb6-4dbd-a491-524e3b461645\VeltrixClient.exe
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixTheme-b1f3f442-7fb6-4dbd-a491-524e3b461645\VeltrixClient.deps.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixTheme-b1f3f442-7fb6-4dbd-a491-524e3b461645\VeltrixClient.runtimeconfig.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixTheme-b1f3f442-7fb6-4dbd-a491-524e3b461645\VeltrixClient.runtimeconfig.dev.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixTheme-b1f3f442-7fb6-4dbd-a491-524e3b461645\VeltrixClient.dll
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixTheme-b1f3f442-7fb6-4dbd-a491-524e3b461645\VeltrixClient.pdb
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\VeltrixClient_MarkupCompile.lref
+E:\Личные проекты\VeltrixClient\obj\Debug\net10.0-windows\App.baml
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixCheck-72245f5a-121b-4c3c-afc7-7a6d53be8faa\VeltrixClient.exe
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixCheck-72245f5a-121b-4c3c-afc7-7a6d53be8faa\VeltrixClient.deps.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixCheck-72245f5a-121b-4c3c-afc7-7a6d53be8faa\VeltrixClient.runtimeconfig.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixCheck-72245f5a-121b-4c3c-afc7-7a6d53be8faa\VeltrixClient.runtimeconfig.dev.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixCheck-72245f5a-121b-4c3c-afc7-7a6d53be8faa\VeltrixClient.dll
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixCheck-72245f5a-121b-4c3c-afc7-7a6d53be8faa\VeltrixClient.pdb
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixIcon-b26fafa1-d8d7-4fa9-acd2-d50d892767ac\VeltrixClient.exe
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixIcon-b26fafa1-d8d7-4fa9-acd2-d50d892767ac\VeltrixClient.deps.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixIcon-b26fafa1-d8d7-4fa9-acd2-d50d892767ac\VeltrixClient.runtimeconfig.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixIcon-b26fafa1-d8d7-4fa9-acd2-d50d892767ac\VeltrixClient.runtimeconfig.dev.json
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixIcon-b26fafa1-d8d7-4fa9-acd2-d50d892767ac\VeltrixClient.dll
+C:\Users\NexusDev\AppData\Local\Temp\VeltrixIcon-b26fafa1-d8d7-4fa9-acd2-d50d892767ac\VeltrixClient.pdb

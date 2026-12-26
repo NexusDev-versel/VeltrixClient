@@ -1,0 +1,8 @@
+<Window x:Class="VeltrixClient.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="VeltrixClient" Width="640" Height="800" MinWidth="470" MinHeight="480"
+ Background="#131217" Foreground="#F7F3FF" FontFamily="Segoe UI" FontSize="14"
+ Icon="Assets/VeltrixIcon.ico" WindowStartupLocation="CenterScreen">
+ <Grid x:Name="Shell"/>
+</Window>

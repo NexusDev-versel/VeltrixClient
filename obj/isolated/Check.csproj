@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\EndpointDns.cs"/>
+    <Compile Include="..\..\Subscriptions.cs;..\..\NetworkWorker.cs;..\..\XrayConfig.cs;..\..\WindowsProxy.cs;..\..\XrayRuntime.cs"/>
+    <Content Include="..\..\Core\**\*" Link="Core\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/>
+  </ItemGroup>
+</Project>
